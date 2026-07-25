@@ -243,3 +243,15 @@ https://github.com/mishalfatima1144
 
 This project is intended for educational and research purposes.
 
+## Deployment
+
+This project is containerized using Docker and can be run locally.
+
+Due to free hosting limitations for Docker-based applications, a public deployment is not included. The API can be started locally using Docker or Python.
+
+Run locally:
+
+```bash
+docker build -t customer-churn-api .
+docker run -p 8000:8000 customer-churn-api
+
